@@ -168,8 +168,8 @@ object DiscordActivityBuilder {
                 } else {
                     albumName
                 },
-            smallImage = artistThumbnail,
-            smallText = artistName,
+            smallImage = "https://raw.githubusercontent.com/evnawu/Metrolist/main/assets/apple-music.png",
+            smallText = "Aplle Music",
             button1Label = renderedBtn1Label,
             button1Url = renderedBtn1Url,
             button2Label = renderedBtn2Label,
